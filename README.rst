@@ -104,7 +104,7 @@ Additionally, you'll want to add a file named ``secrets.py`` to the filesystem t
     }
 
     location = {
-        "zipcode" = "12345",
+        "zipcode": "12345",
     }
 
 Instructions for filling out this file can be found in the project parent repository.
